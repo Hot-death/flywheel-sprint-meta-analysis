@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated manuscript and the archived release."
+title: "Effects of Flywheel Resistance Training on Standing-Start Linear Sprint Performance: A Systematic Review and Meta-Analysis"
+version: "1.7"
+date-released: "2026-09-24"
+type: dataset
+authors:
+  - family-names: "Jiang"
+    given-names: "Yijin"
+  - family-names: "Yan"
+    given-names: "Ziyan"
+  - family-names: "Hong"
+    given-names: "Xin"
+  - family-names: "Tang"
+    given-names: "Jiaoxiang"
+  - family-names: "Li"
+    given-names: "Shiyong"
+  - family-names: "Lin"
+    given-names: "Lehai"
+keywords:
+  - "flywheel training"
+  - "resistance training"
+  - "sprinting"
+  - "speed"
+  - "isoinertial training"
+  - "athletic performance"

@@ -1,0 +1,24 @@
+FLYWHEEL GITHUB MANUAL UPLOAD — MINIMAL STEPS
+
+Repository name:
+flywheel-sprint-meta-analysis
+
+Visibility:
+Private for the blinded-review stage.
+
+1. Create the empty repository.
+2. Do not auto-create README, .gitignore, or License on the GitHub creation page.
+3. Open the repository and choose:
+   Add file -> Upload files
+4. Upload the CONTENTS of your frozen v1.7 reproducibility archive, preserving folders.
+5. Also upload the README.md, CITATION.cff, RELEASE_NOTES.md, and CHECKSUMS.sha256 files supplied in this package if they are not already present in the frozen archive.
+6. Commit message:
+   Initial private reproducibility release v1.7
+7. Confirm that the repository remains Private while the manuscript is blinded.
+8. Do not add a public DOI or repository URL to the blinded manuscript yet.
+9. After repository contents are verified, create a GitHub release/tag named:
+   v1.7
+10. Zenodo deposition and unblinded-manuscript URL/DOI replacement should occur only at the appropriate public-release stage.
+
+IMPORTANT:
+Do not upload internal audit notes, chat transcripts, prompts, temporary test logs, or manuscript-review instructions to the public repository.

@@ -1,0 +1,12 @@
+source(file.path("R", "00_helpers.R"))
+dir.create("reproduced_outputs", showWarnings = FALSE)
+dat <- read_effects(); V <- make_V(dat,.70,.70)
+extract_term <- function(obj,idx,label){test<-obj$test;beta<-as.numeric(coef(obj$fit)[idx]);se<-extract_col(test,c("SE"))[idx];df<-extract_col(test,c("df_Satt","df","d.f. (Satt)"))[idx];p<-extract_col(test,c("p_Satt","p","p-val (Satt)"))[idx];data.frame(diagnostic=label,estimate=beta,ci_lower=beta-qt(.975,df)*se,ci_upper=beta+qt(.975,df)*se,p_value=p)}
+dat$smd_precision_predictor <- sqrt(1/dat$n_frt+1/dat$n_comparator)
+smd <- fit_model(dat,V,mods=~smd_precision_predictor)
+dat$egger_se <- sqrt(morris_vi(dat$hedges_g,dat$n_frt,dat$n_comparator,.70))
+egger <- fit_model(dat,V,mods=~egger_se)
+dat$peese_vi <- morris_vi(dat$hedges_g,dat$n_frt,dat$n_comparator,.70)
+peese <- fit_model(dat,V,mods=~peese_vi)
+out <- rbind(extract_term(smd,2,"SMD-aware asymmetry slope"),extract_term(egger,2,"Conventional Egger slope"),extract_term(egger,1,"PET adjusted intercept"),extract_term(peese,1,"PEESE adjusted intercept"))
+write.csv(out,file.path("reproduced_outputs","small_study_diagnostics.csv"),row.names=FALSE)

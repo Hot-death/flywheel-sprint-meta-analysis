@@ -1,0 +1,1 @@
+This directory is populated when `R/run_all.R` is executed. The workflow writes `sessionInfo.txt` and `package_versions.csv` for the executing environment. No synthetic sessionInfo is supplied in the archived package.

@@ -1,0 +1,7 @@
+source(file.path("R","00_check_dependencies.R"))
+source(file.path("R","01_primary_analysis.R"))
+source(file.path("R","02_sensitivity_analyses.R"))
+source(file.path("R","03_small_study_diagnostics.R"))
+source(file.path("R","04_figures.R"))
+source(file.path("R","05_validate_outputs.R"))
+source(file.path("R","06_capture_environment.R"))

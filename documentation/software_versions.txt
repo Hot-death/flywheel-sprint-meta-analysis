@@ -1,0 +1,6 @@
+Reported analysis environment
+R 4.5.3
+metafor 5.0.1
+clubSandwich 0.7.0
+
+The executing environment is captured by R/06_capture_environment.R during reproduction.

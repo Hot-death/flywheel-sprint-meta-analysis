@@ -1,0 +1,34 @@
+﻿study_id,study,tool,overall_judgment,included_in_rob_restricted_analysis,quantitative_status,domains_driving_exclusion
+ST001,Fiorilli et al. (10),RoB 2,Some concerns,Yes,Quantitative,—
+ST002,Canós et al. (4),RoB 2,Some concerns,Yes,Eligible; nonquantitative,—
+ST003,Timmins et al. (39),RoB 2,Some concerns,Yes,Eligible; nonquantitative,—
+ST004,Nuñez et al. (18),RoB 2,Some concerns,Yes,Quantitative,—
+ST005,Xue et al. (43),RoB 2,Some concerns,Yes,Quantitative,—
+ST006,Galiano et al. (11),RoB 2,Some concerns,Yes,Quantitative,—
+ST007,Arsenis et al. (1),RoB 2,Some concerns,Yes,Quantitative,—
+ST008,Maroto-Izquierdo et al. (16),RoB 2,Some concerns,Yes,Quantitative,—
+ST009,Hu et al. (14),RoB 2,Some concerns,Yes,Quantitative,—
+ST010,de Hoyo et al. (7),RoB 2,Some concerns,Yes,Quantitative,—
+ST011,Gonzalo-Skok et al. (13),RoB 2,Some concerns,Yes,Quantitative,—
+ST012,Pecci et al. (23),RoB 2,Some concerns,Yes,Quantitative,—
+ST013,Madruga-Parera et al. (15),RoB 2,Some concerns,Yes,Quantitative,—
+ST014,Peng et al. (24),RoB 2,Some concerns,Yes,Quantitative,—
+ST015,Stojanović et al. (37),RoB 2,Some concerns,Yes,Quantitative,—
+ST016,Raya-González et al. (28),RoB 2,Some concerns,Yes,Quantitative,—
+ST017,Ryan et al. (30),RoB 2,Some concerns,Yes,Quantitative,—
+ST018,Tan et al. (38),RoB 2,Some concerns,Yes,Quantitative,—
+ST019,Westblad et al. (42),RoB 2,Some concerns,Yes,Quantitative,—
+ST020,O’Brien et al. (19),RoB 2,Some concerns,Yes,Quantitative,—
+ST021,de Hoyo et al. (8),ROBINS-I (2016),Serious,No,Quantitative,D1 + D5 Serious
+ST022,Sagelv et al. (33),RoB 2,Some concerns,Yes,Quantitative,—
+ST023,Coratella et al. (6),RoB 2,Some concerns,Yes,Quantitative,—
+ST024,Dou et al. (9),RoB 2,Some concerns,Yes,Quantitative,—
+ST025,González Alcántara et al. (12),RoB 2,High,No,Quantitative,D1/D2/D3 High
+ST026,Paredes-Gómez et al. (22),ROBINS-I (2016),Serious,No,Eligible; nonquantitative,D1 Serious + D5 Serious
+ST027,Vázquez Romero et al. (40),RoB 2,High,No,Quantitative,D2 High
+ST028,Canós et al. (5),RoB 2,High,No,Eligible; nonquantitative,D2 High — adherence-selected analysis / unresolved sample flow
+ST029,Raya-González et al. (29),RoB 2,Some concerns,Yes,Quantitative,—
+ST030,Sabido et al. (31),ROBINS-I (2016),Serious,No,Quantitative,D1 Serious + D5 Serious
+ST031,Sáez de Villarreal et al. (32),RoB 2,Some concerns,Yes,Quantitative,—
+ST032,Sánchez-Sánchez et al. (34),RoB 2,Some concerns,Yes,Quantitative,—
+ST033,Cabanillas et al. (3),RoB 2,Some concerns,Yes,Eligible; nonquantitative,—

@@ -1,13 +1,15 @@
 # Repository scope
 
-This repository supports **analysis reproducibility from the verified effect-level analytical dataset** used in the final meta-analysis. It provides the effect-level analytical dataset, eligible-study characteristics, study-level risk-of-bias classifications, search strategies and screening decisions, analysis code, reported model outputs, article figures, and source-level provenance documentation.
+This repository supports both **source-to-effect reconstruction for all 53 primary quantitative effects** and reproduction of the final meta-analytic workflow.
 
-## Reproducibility boundary
+## Source-to-effect layer
 
-The deposited workflow reproduces the reported statistical analyses, uncertainty estimates, sensitivity analyses, moderators, diagnostics, and analytical figures from `data/effect_level_data.csv`. It should not be interpreted as a complete source-to-effect reconstruction archive for every included comparison.
+`data/arm_level_inputs_53.csv` contains the sufficient study-level inputs used by the frozen Morris controlled pretest-posttest estimator. Fifty effects have complete arm-specific pre/post means. Three effects use reported arm change means plus independently verified baseline SDs; unavailable pre/post values are left missing rather than fabricated.
 
-For some studies, complete source-level arm-specific baseline and postintervention means and standard deviations are not present in the public deposit. Those effect rows enter the reproducibility workflow from independently source-verified effect-level estimates and associated sampling-variance/dependency fields. Source-level arm data are included separately where a specific data-recovery, graph-digitization, or provenance issue required explicit documentation.
+`R/00_construct_effects_from_arms.R` reconstructs source-precision Hedges g, applies the documented historical precision bridge used by the frozen analysis, recomputes the sampling variance at r = 0.70, and requires exact agreement with the 53 frozen analytical targets before model fitting proceeds.
 
-This distinction is intentional: **the final analyses are computationally reproducible from the deposited analytical dataset, whereas de novo reconstruction of every Hedges g directly from each original report is only partially supported by the public deposit.**
+## Analysis layer
+
+The remaining scripts reproduce the three-level meta-analysis, CR2/Satterthwaite inference, restricted/comparator analyses, moderator analyses, covariance-assumption scenarios, leave-one-study-cluster-out/start-position checks, small-study diagnostics, and analytical figure reconstructions.
 
 The deposit contains no individual participant data, private correspondence, credentials, or copyrighted publisher full texts.

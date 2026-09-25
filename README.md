@@ -11,7 +11,7 @@ This repository accompanies the systematic review and meta-analysis:
 - 53 primary standing-start sprint effect estimates
 - 5 eligible study clusters that did not contribute quantitatively
 
-Primary pooled result:
+Primary pooled result (rounded as reported):
 
 - Hedges g = 0.220
 - CR2 95% CI = 0.079 to 0.361
@@ -22,30 +22,31 @@ Positive effect sizes favor flywheel resistance training.
 
 ## Reproducibility scope
 
-The deposit is designed to reproduce the reported meta-analytic results from the **verified effect-level analytical dataset**. It includes the effect identifiers, study/contrast metadata, sample sizes, effect estimates, sampling variances, dependency fields, risk-of-bias classifications, exact search strategies, screening decisions, code, outputs, and figure-reconstruction inputs required for that analytical workflow.
+Version 1.8 closes the source-to-effect layer for all 53 primary quantitative effects. The deposit contains sufficient study-level source inputs to reconstruct each final Morris controlled pretest-posttest standardized effect, the frozen analytical effect-level dataset, dependency fields, risk-of-bias classifications, exact search and screening records, analysis code, machine-readable reference outputs, article figures, and the captured native-R environment.
 
-For some studies, the deposit does **not** contain every source-level baseline and postintervention arm mean and SD needed to reconstruct the standardized effect from the original article de novo. In those cases, reproduction begins from the independently source-verified effect-level analytical estimate. Source-level arm data and provenance are included where a specific recovery or derivation issue required explicit documentation. See `documentation/repository_scope.md`.
+Fifty effects contain complete arm-specific pre/post means and baseline SDs. Three effects use reported arm change means together with independently verified baseline SDs because complete pre/post means were not available in the source layer. These rows still contain all inputs required by the frozen estimator; unavailable source values are not invented. See `documentation/source_to_effect_reconstruction.md`.
+
+The source-to-effect reconstruction reproduces 53/53 frozen `g` and `vi` values exactly. The full model workflow was also executed under R 4.5.3 with metafor 5.0.1 and clubSandwich 0.7.0. Repeated multilevel model fits can show machine-level floating-point differences across generated summary files/platforms; the validation workflow uses prespecified numerical tolerances and the reported rounded results are unchanged.
 
 ## Repository contents
 
-- `data/` — verified effect-level analytical data, study characteristics, risk-of-bias classifications, exact formal and update search queries, update-screening decisions, search-flow counts, and source-level provenance files.
-- `R/` — scripts for the primary model, sensitivity analyses, moderator analyses, small-study diagnostics, analytical figure reconstruction, numerical/content validation, and environment capture.
-- `outputs/` — machine-readable reference results reported with the article.
+- `data/` — source/arm-level inputs for the 53 primary effects, frozen effect targets, effect-level analytical data, eligible-study characteristics, risk-of-bias data, exact formal/update search material, update-screening decisions, and source-provenance files.
+- `R/` — source-to-effect construction, primary model, sensitivity/moderator analyses, small-study diagnostics, analytical figure reconstruction, validation, and environment capture.
+- `outputs/` — machine-readable reference outputs and the 53-row effect-reconstruction validation table.
 - `figures/` — vector versions of the three article figures.
-- `documentation/` — data dictionary, search documentation, analytical methods, reported software versions, repository scope, and reproducibility notes.
-- `environment/` — created by the workflow at run time and populated with `sessionInfo()` and package versions.
+- `documentation/` — extraction template, source-to-effect audit, data dictionary, search documentation, analytical methods, software versions, repository scope, and run order.
+- `environment/` — `sessionInfo()` and package versions from the native-R closure run.
+- `audit/` — source-to-effect alignment, numerical comparison, figure visual review, and frozen-v1.7 integrity evidence.
 
 ## Reproducing the quantitative analysis
 
-The reported analysis used R 4.5.3, metafor 5.0.1, and clubSandwich 0.7.0. From the repository root:
+The closure run used R 4.5.3, metafor 5.0.1, and clubSandwich 0.7.0. From the repository root:
 
 ```r
 source(file.path("R", "run_all.R"))
 ```
 
-Reproduced tables are written to `reproduced_outputs/`, complete analytical figure reconstructions to `reproduced_figures/`, and the executing R environment to `environment/`.
-
-The workflow reconstructs the primary model, restricted/comparator analyses, moderator analyses, covariance-assumption scenarios, leave-one-study-cluster-out/start-position checks, small-study diagnostics, and analytical figure outputs from the deposited effect-level data.
+The workflow first reconstructs and validates all 53 effects. It then rebuilds the primary model, restricted/comparator analyses, moderator analyses, covariance-assumption scenarios, leave-one-study-cluster-out/start-position checks, small-study diagnostics, and analytical figures. Reproduced outputs are written to `reproduced_outputs/`, analytical figure reconstructions to `reproduced_figures/`, and the executing environment to `environment/`.
 
 ## Search documentation
 

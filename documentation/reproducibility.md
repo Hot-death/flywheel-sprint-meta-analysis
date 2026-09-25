@@ -6,12 +6,18 @@ From the repository root, execute:
 source(file.path("R", "run_all.R"))
 ```
 
-The workflow performs dependency checks, reconstructs the primary analysis, restricted/comparator analyses, moderator analyses, covariance-assumption scenarios, leave-one-study-cluster-out/start-position checks, small-study diagnostics, and analytical figure reconstructions, and validates central evidence-base counts and reported numerical results.
+## Gate 1 — source to effect
 
-Outputs are written to `reproduced_outputs/` and `reproduced_figures/`. The final workflow step writes `environment/sessionInfo.txt` and `environment/package_versions.csv`, recording the R environment actually used for the reproduction attempt.
+The workflow first reads `data/arm_level_inputs_53.csv` and reconstructs all 53 primary effects. It validates reconstructed Hedges g and sampling variance against the frozen analytical targets. Any mismatch stops execution before model fitting.
 
-## Starting point
+## Gate 2 — full analysis
 
-The computational starting point is `data/effect_level_data.csv`, the independently source-verified analytical dataset. The repository does not claim complete source-to-effect reconstruction for every row; see `repository_scope.md` for this boundary.
+After Gate 1 passes, the workflow reconstructs the primary model, restricted/comparator analyses, moderator analyses, covariance-assumption scenarios, leave-one-study-cluster-out/start-position checks, small-study diagnostics, and analytical figure reconstructions.
 
-The publication-layout figures remain available in `figures/`; `reproduced_figures/` provides independently generated analytical checks rather than typesetting-identical copies.
+Outputs are written to `reproduced_outputs/` and `reproduced_figures/`. The final workflow step writes `environment/sessionInfo.txt` and `environment/package_versions.csv`.
+
+## Native-R closure run
+
+The v1.8 closure run completed successfully under R 4.5.3 on Ubuntu 24.04.3 with metafor 5.0.1 and clubSandwich 0.7.0. Source-to-effect validation was exact for 53/53 rows. The primary model reproduced the frozen analytical result; covariance-sensitivity reruns showed only very small floating-point differences within the validation tolerances. See `audit/`.
+
+Publication-layout figures remain in `figures/`; newly generated analytical checks are written to `reproduced_figures/`.

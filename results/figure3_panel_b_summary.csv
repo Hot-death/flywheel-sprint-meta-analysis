@@ -1,0 +1,4 @@
+﻿Analysis,I2_min_percent,I2_max_percent,PI_included_zero_n_of_16,CR2_CI_excluded_zero_n_of_16
+Primary,7.94323096249751e-17,86.44194309807664,13,16
+RCT only,1.5919458447187444e-14,88.28562923162158,14,16
+Risk-of-bias restricted,5.996681626396358e-17,85.16669386082812,11,16

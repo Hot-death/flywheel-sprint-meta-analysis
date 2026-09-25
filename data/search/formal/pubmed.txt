@@ -1,0 +1,32 @@
+(
+  "flywheel training"[Title/Abstract]
+  OR "flywheel resistance training"[Title/Abstract]
+  OR "flywheel resistance exercise"[Title/Abstract]
+  OR "flywheel exercise"[Title/Abstract]
+  OR "flywheel squat"[Title/Abstract]
+  OR "iso-inertial training"[Title/Abstract]
+  OR "isoinertial training"[Title/Abstract]
+  OR "conical pulley"[Title/Abstract]
+  OR (
+    flywheel*[Title/Abstract]
+    AND (
+      train*[Title/Abstract]
+      OR exercis*[Title/Abstract]
+      OR resistance[Title/Abstract]
+      OR strength[Title/Abstract]
+      OR squat*[Title/Abstract]
+      OR eccentric*[Title/Abstract]
+    )
+  )
+)
+AND
+(
+  sprint*[Title/Abstract]
+  OR "sprint performance"[Title/Abstract]
+  OR "sprinting performance"[Title/Abstract]
+  OR "linear sprint"[Title/Abstract]
+  OR "linear sprinting"[Title/Abstract]
+  OR "sprint speed"[Title/Abstract]
+  OR "running speed"[Title/Abstract]
+  OR "sprint acceleration"[Title/Abstract]
+)

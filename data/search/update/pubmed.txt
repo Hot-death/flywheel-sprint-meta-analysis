@@ -1,0 +1,8 @@
+(
+  "flywheel training"[Title/Abstract] OR "flywheel resistance training"[Title/Abstract] OR "flywheel resistance exercise"[Title/Abstract] OR "flywheel exercise"[Title/Abstract] OR "flywheel squat"[Title/Abstract] OR flywheel*[Title/Abstract] OR isoinertial*[Title/Abstract] OR "iso-inertial"[Title/Abstract] OR "iso inertial"[Title/Abstract] OR "isoinertial technology"[Title/Abstract] OR "inertial technology"[Title/Abstract] OR "inertial training"[Title/Abstract] OR "inertial resistance"[Title/Abstract] OR "rotational inertia"[Title/Abstract] OR "rotary inertia"[Title/Abstract] OR "conical pulley"[Title/Abstract] OR "centrifugal trainer"[Title/Abstract] OR YoYo[Title/Abstract] OR kBox[Title/Abstract] OR VersaPulley[Title/Abstract] OR ProSquat[Title/Abstract] OR "Handy Gym"[Title/Abstract] OR Desmotec[Title/Abstract]
+  OR (("eccentric overload"[Title/Abstract] OR "eccentric-overload"[Title/Abstract]) AND (train*[Title/Abstract] OR strength[Title/Abstract] OR resist*[Title/Abstract] OR device*[Title/Abstract]))
+)
+AND
+(
+  sprint*[Title/Abstract] OR "running speed"[Title/Abstract] OR "maximal running speed"[Title/Abstract] OR "running velocity"[Title/Abstract] OR "linear speed"[Title/Abstract] OR "speed performance"[Title/Abstract] OR "acceleration performance"[Title/Abstract] OR "acceleration time"[Title/Abstract] OR "flying sprint"[Title/Abstract]
+)

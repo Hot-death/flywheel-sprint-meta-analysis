@@ -1,0 +1,8 @@
+source(file.path("code", "dependencies.R"))
+source(file.path("code", "effects.R"))
+source(file.path("code", "primary.R"))
+source(file.path("code", "sensitivity.R"))
+source(file.path("code", "diagnostics.R"))
+source(file.path("code", "figures.R"))
+source(file.path("code", "verify.R"))
+source(file.path("code", "environment.R"))

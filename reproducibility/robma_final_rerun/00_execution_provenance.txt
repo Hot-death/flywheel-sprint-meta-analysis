@@ -1,0 +1,32 @@
+Final 53-effect / 28-study-cluster RoBMA reproducibility rerun
+
+Started: 2026-10-04 19:16:28
+Finished: 2026-10-04 19:17:57
+R: R version 4.5.3 (2026-03-11 ucrt)
+RoBMA: 4.0.0
+JAGS: 4.3.2
+
+Model specification:
+measure = SMD
+model_type = PSMA
+cluster = study_id
+adapt = 5000
+burnin = 5000
+sample = 10000
+parallel = TRUE
+seed = 20260827
+prior scales = 0.5x / 1x / 2x
+
+Evidence base:
+effects = 53
+study clusters = 28
+
+SHA256 final effects.csv: 88ad187cca6fbb845862650a359120fb57dd3ca7400d62380f394af9c41e14f4
+SHA256 robma.R: fc3683b960f9184b9575d494422cfbd734f55dc498353cd4a51a20b3b50cc24b
+SHA256 exported analysis input: fc73e81e05d4d29ed093475532e15f29f6116ae6fca0a6c3be6b5196cd6dc374
+
+Runtime note:
+48 runtime warnings were Windows/JAGS character-encoding warnings generated while parsing JAGS module-loading messages; no model-fitting, sampling, or convergence failure was reported.
+
+Interpretation note:
+Exact heterogeneity inclusion Bayes factors were not used for substantive inference because Monte Carlo error was high for the rarely sampled no-heterogeneity models.

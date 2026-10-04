@@ -1,0 +1,28 @@
+
+Robust Bayesian Model-Averaged Multilevel Random-Effects Model (k = 53, clusters = 28)
+
+Component Inclusion
+                 Prior prob. Post. prob. Inclusion BF error%(Inclusion BF)
+Effect                 0.500       0.422        0.730                6.276
+Heterogeneity          0.500       0.999      966.742               72.284
+Publication Bias       0.500       0.694        2.269                5.887
+[0;31mBayes factor MC error for tau is based on 31 posterior samples from the less frequent model.[0m
+
+Estimates
+     Mean    SD  0.025   0.5 0.975 error(MCMC) error(MCMC)/SD  ESS R-hat
+mu  0.060 0.131 -0.164 0.000 0.321     0.00494          0.038  761 1.010
+tau 0.329 0.077  0.188 0.325 0.491     0.00104          0.014 5565 1.000
+rho 0.791 0.176  0.340 0.836 0.993     0.00264          0.015 4444 1.000
+
+Publication Bias
+                   Mean    SD 0.025   0.5 0.975 error(MCMC) error(MCMC)/SD   ESS R-hat
+omega[0,0.025]    1.000 0.000 1.000 1.000 1.000          NA             NA    NA    NA
+omega[0.025,0.05] 0.984 0.072 0.733 1.000 1.000     0.00066          0.009 12125 1.000
+omega[0.05,0.5]   0.965 0.108 0.579 1.000 1.000     0.00110          0.010  9968 1.000
+omega[0.5,0.95]   0.911 0.233 0.181 1.000 1.000     0.00271          0.012  7449 1.000
+omega[0.95,0.975] 0.912 0.232 0.181 1.000 1.000     0.00271          0.012  7431 1.000
+omega[0.975,1]    0.916 0.231 0.181 1.000 1.000     0.00273          0.012  7259 1.000
+PET               0.211 0.377 0.000 0.000 1.086     0.01274          0.034  1330 1.011
+PEESE             0.460 0.900 0.000 0.000 2.815     0.01959          0.022  2363 1.001
+P-value intervals for publication bias weights omega correspond to one-sided p-values.
+

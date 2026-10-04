@@ -1,0 +1,8 @@
+RoBMA package version: 4.0.0 
+R version: R version 4.5.3 (2026-03-11 ucrt) 
+Effects: 53 
+Unique study clusters: 28 
+Median Hedges g: 0.188 
+Range Hedges g: -0.936 to 2.18471612394188 
+Primary sampling variance: sampling_variance_r0_70
+Seed: 20260827

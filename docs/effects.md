@@ -8,6 +8,8 @@ For flywheel arm 1 and comparator arm 2:
 - Sprint time is lower-better, so positive values are oriented in favor of flywheel training: `g = cP * (Change_comp - Change_FRT) / SDpre_pooled`.
 - Main sampling variance uses the Morris-type equation with pre-post correlation r = 0.70.
 
-A documented precision rule is retained to reproduce the analytical layer exactly: effects 1–49 use g rounded to three decimals before variance is recomputed, whereas effects 50–53 retain full-precision g. The reconstructed and analytical values match for all 53 effects.
+For exact reproduction of the reference analytical dataset, `Precision_Rule` records the numerical precision at which each effect entered the analytical layer. Effects 1–49 were stored to three decimals before the corresponding variance was recomputed, whereas four later recovered effects retained source precision. Source-precision reconstructions and reference analytical values are both retained so this numerical convention is explicit; the resulting differences are below 0.001 in g and do not alter the displayed three-decimal effect estimates.
 
-Source locations, derivation methods, reviewer-verification notes, source-consistency notes, and shared-arm identifiers are retained in `data/arms.csv`.
+Inputs for three study clusters were digitized from published figures: pre- and post-intervention values for Xue et al. (2025) were digitized from individual data points, and baseline standard deviations for de Hoyo et al. (2015b) and Dou et al. (2026) were digitized and combined with the reported change means. The raw input type of each effect is recorded in `data/arms.csv`.
+
+Source locations, derivation methods, independent verification notes, source-consistency notes, and shared-arm identifiers are retained in `data/arms.csv`.

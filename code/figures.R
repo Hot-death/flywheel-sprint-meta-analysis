@@ -201,10 +201,10 @@ arrow_down(update_x, 4.87, 4.60)
 # Verification/recovery branch, separated from the initial evidence box
 recovery_x <- 6.15; recovery_w <- 3.35
 box_text(recovery_x, 3.18, recovery_w, 1.22,
-         "Published-data recovery\nRaya-González et al. (28)\nRestored to quantitative synthesis\n+1 quantitative study cluster / +3 effect estimates",
+         "Published-data recovery\nRaya-González et al. (2021a)\nRestored to quantitative synthesis\n+1 quantitative study cluster / +3 effect estimates",
          cex = 0.55, fill = "grey96")
 box_text(recovery_x, 1.82, recovery_w, 1.20,
-         "Additional published-data and contrast recovery\nSabido et al. (31) added to quantitative synthesis\nStojanović et al. (37) ×2; Sagelv et al. (33) ×1\n+1 quantitative study cluster / +4 effect estimates",
+         "Additional published-data and contrast recovery\nSabido et al. (2017) added to quantitative synthesis\nStojanović et al. (2021) ×2; Sagelv et al. (2020) ×1\n+1 quantitative study cluster / +4 effect estimates",
          cex = 0.53, fill = "grey96")
 arrow_right(formal_x + formal_w/2, recovery_x - recovery_w/2, 3.18)
 arrow_down(recovery_x, 2.57, 2.42)
@@ -225,7 +225,7 @@ dev.off()
 # Figure 2: effect-level forest plot with pooled CR2 CI and prediction interval
 # -------------------------------------------------------------------------
 dat <- read.csv(file.path("data", "effects.csv"),
-                stringsAsFactors = FALSE, check.names = FALSE)
+                stringsAsFactors = FALSE, check.names = FALSE, fileEncoding = "UTF-8-BOM")
 primary <- read.csv(file.path("reproduced/results", "primary_model.csv"),
                     stringsAsFactors = FALSE, check.names = FALSE)
 
@@ -269,7 +269,7 @@ text((plo + phi) / 2, pi_y - 0.42,
 dev.off()
 
 # -------------------------------------------------------------------------
-# Figure 3: covariance-sensitivity pooled effects and heterogeneity/intervals
+# Figure S1: covariance-sensitivity pooled effects and heterogeneity/intervals
 # -------------------------------------------------------------------------
 files <- c(
   Primary = "primary_covariance_scenarios.csv",
@@ -292,10 +292,10 @@ sc <- lapply(names(files), function(label) {
   )
 })
 sc <- do.call(rbind, sc)
-write.csv(sc[, 1:4], file.path("reproduced/results", "figure3_panel_a_summary.csv"), row.names = FALSE)
-write.csv(sc[, c(1, 5:8)], file.path("reproduced/results", "figure3_panel_b_summary.csv"), row.names = FALSE)
+write.csv(sc[, 1:4], file.path("reproduced/results", "figure_s1_panel_a_summary.csv"), row.names = FALSE)
+write.csv(sc[, c(1, 5:8)], file.path("reproduced/results", "figure_s1_panel_b_summary.csv"), row.names = FALSE)
 
-open_pdf_device(file.path("reproduced/figures", "figure_3_sensitivity.pdf"), 11.5, 4.8)
+open_pdf_device(file.path("reproduced/figures", "figure_s1_covariance.pdf"), 11.5, 4.8)
 layout(matrix(c(1, 2), 1, 2), widths = c(1.15, 1.85))
 
 # Panel A
@@ -362,4 +362,58 @@ for (i in seq_len(nrow(sc))) {
 segments(1.30, 0.42, 2.25, 0.42, col = "grey40")
 segments(c(1.30, 1.775, 2.25), 0.37, c(1.30, 1.775, 2.25), 0.47, col = "grey40")
 text(c(1.30, 1.775, 2.25), 0.28, c("0", "50", "100"), cex = 0.58)
+dev.off()
+
+# -------------------------------------------------------------------------
+# Figure 3: pooled estimates in the primary, sensitivity, and comparator analyses
+# -------------------------------------------------------------------------
+ms <- read.csv(file.path("reproduced/results", "main_and_sensitivity_models.csv"),
+               stringsAsFactors = FALSE, check.names = FALSE)
+figure3_rows <- c("Primary", "RCT only", "Risk-of-bias restricted",
+                  "Excluding start >= 1 m behind first gate",
+                  "Active non-FRT comparator", "Passive/usual comparator")
+f3 <- ms[match(figure3_rows, ms$analysis), ]
+stopifnot(!any(is.na(f3$estimate)))
+write.csv(f3[, c("analysis", "effects", "study_clusters", "estimate", "ci_lower", "ci_upper",
+                 "pi_lower", "pi_upper")],
+          file.path("reproduced/results", "figure_3_summary.csv"), row.names = FALSE)
+
+open_pdf_device(file.path("reproduced/figures", "figure_3_summary.pdf"), 9, 4.2)
+par(mar = c(4.5, 17, 1, 6))
+yy <- rev(seq_len(nrow(f3)))
+plot(NA, xlim = c(-0.8, 1.2), ylim = c(0.5, nrow(f3) + 0.5), yaxt = "n", ylab = "",
+     xlab = "Hedges g", bty = "n")
+abline(v = 0, col = "grey40")
+segments(f3$pi_lower, yy, f3$pi_upper, yy, col = "grey55")
+segments(f3$pi_lower, yy - 0.12, f3$pi_lower, yy + 0.12, col = "grey55")
+segments(f3$pi_upper, yy - 0.12, f3$pi_upper, yy + 0.12, col = "grey55")
+segments(f3$ci_lower, yy, f3$ci_upper, yy, lwd = 4, lend = 1)
+points(f3$estimate, yy, pch = c(23, rep(22, nrow(f3) - 1)),
+       bg = c("black", rep("white", nrow(f3) - 1)), cex = c(1.8, rep(1.3, nrow(f3) - 1)))
+axis(2, at = yy, labels = f3$analysis, las = 1, cex.axis = 0.8, tick = FALSE)
+mtext(paste0(f3$effects, " / ", f3$study_clusters), side = 4, at = yy, las = 1,
+      line = 1, cex = 0.75)
+legend("bottomright", legend = c("CR2 95% confidence interval", "95% prediction interval"),
+       lwd = c(4, 1), col = c("black", "grey55"), bty = "n", cex = 0.7, inset = c(0, -0.02))
+dev.off()
+
+# -------------------------------------------------------------------------
+# Figure S2: funnel plot of the 53 effects (sampling variance with r = 0.70)
+# -------------------------------------------------------------------------
+primary <- read.csv(file.path("reproduced/results", "primary_model.csv"),
+                    stringsAsFactors = FALSE, check.names = FALSE)
+se <- sqrt(dat$sampling_variance_r0_70)
+smax <- max(se) * 1.05
+est <- primary$estimate[1]
+open_pdf_device(file.path("reproduced/figures", "figure_s2_funnel.pdf"), 6.5, 6)
+par(mar = c(4.5, 4.5, 1, 1))
+plot(dat$hedges_g, se, ylim = c(smax, 0),
+     xlim = range(c(dat$hedges_g, est - 1.96 * smax, est + 1.96 * smax)),
+     pch = ifelse(dat$comparator_class == "active_non_FRT", 15, 0),
+     xlab = "Hedges g", ylab = "Standard error", bty = "n")
+abline(v = est)
+lines(est - 1.96 * c(0, smax), c(0, smax), lty = 2)
+lines(est + 1.96 * c(0, smax), c(0, smax), lty = 2)
+legend("bottomright", legend = c("Active non-FRT comparator", "Passive/usual comparator"),
+       pch = c(15, 0), bty = "n", cex = 0.8)
 dev.off()

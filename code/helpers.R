@@ -4,7 +4,8 @@ suppressPackageStartupMessages({
 })
 
 read_effects <- function(path = file.path("data", "effects.csv")) {
-  dat <- read.csv(path, stringsAsFactors = FALSE, check.names = FALSE)
+  dat <- read.csv(path, stringsAsFactors = FALSE, check.names = FALSE,
+                  fileEncoding = "UTF-8-BOM")
   dat$effect_id <- factor(dat$effect_id, levels = dat$effect_id)
   dat$study_id <- factor(dat$study_id, levels = unique(dat$study_id))
   dat

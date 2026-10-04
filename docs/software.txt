@@ -1,3 +1,5 @@
 R 4.5.3
 metafor 5.0.1
 clubSandwich 0.7.0
+RoBMA 4.0.0
+JAGS 4.3.2

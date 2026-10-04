@@ -1,18 +1,27 @@
 source(file.path("code", "helpers.R"))
 dat <- read_effects()
-dir.create("reproduced/results", showWarnings = FALSE)
-primary <- fit_model(dat, make_V(dat, 0.70, 0.70))
-write.csv(primary_summary(primary, dat), file.path("reproduced/results", "primary_model.csv"), row.names=FALSE)
+dir.create(file.path("reproduced", "results"), showWarnings = FALSE, recursive = TRUE)
 
-rct <- dat[dat$randomized_trial == "yes", ]
-rob <- dat[dat$included_in_rob_restricted_analysis == "yes", ]
-active <- dat[dat$comparator_class == "active_non_FRT", ]
-passive <- dat[dat$comparator_class == "passive_or_usual", ]
+# Primary model (r_prepost = 0.70; rho = 0.70) with the residual heterogeneity test.
+primary <- fit_model(dat, make_V(dat, 0.70, 0.70))
+primary_row <- primary_summary(primary, dat)
+primary_row$QE <- primary$fit$QE
+primary_row$QE_df <- primary$fit$k - primary$fit$p
+primary_row$QE_p <- primary$fit$QEp
+write.csv(primary_row, file.path("reproduced", "results", "primary_model.csv"), row.names = FALSE)
+
+fit_subset <- function(d, label) {
+  d <- droplevels(d)
+  cbind(analysis = label, primary_summary(fit_model(d, make_V(d, 0.70, 0.70)), d))
+}
+
 models <- rbind(
-  cbind(analysis="Primary", primary_summary(primary,dat)),
-  cbind(analysis="RCT only", primary_summary(fit_model(rct,make_V(rct,.70,.70)),rct)),
-  cbind(analysis="Risk-of-bias restricted", primary_summary(fit_model(rob,make_V(rob,.70,.70)),rob)),
-  cbind(analysis="Active non-FRT comparator", primary_summary(fit_model(active,make_V(active,.70,.70)),active)),
-  cbind(analysis="Passive/usual comparator", primary_summary(fit_model(passive,make_V(passive,.70,.70)),passive))
+  cbind(analysis = "Primary", primary_summary(primary, dat)),
+  fit_subset(dat[dat$randomized_trial == "yes", ], "RCT only"),
+  fit_subset(dat[dat$included_in_rob_restricted_analysis == "yes", ], "Risk-of-bias restricted"),
+  fit_subset(dat[dat$start_offset_ge_1m == "no", ], "Excluding start >= 1 m behind first gate"),
+  fit_subset(dat[dat$comparator_class == "active_non_FRT", ], "Active non-FRT comparator"),
+  fit_subset(dat[dat$comparator_class == "passive_or_usual", ], "Passive/usual comparator"),
+  fit_subset(dat[dat$distance_m != 60, ], "Excluding the 60-m effect")
 )
-write.csv(models,file.path("reproduced/results","main_and_sensitivity_models.csv"),row.names=FALSE)
+write.csv(models, file.path("reproduced", "results", "main_and_sensitivity_models.csv"), row.names = FALSE)

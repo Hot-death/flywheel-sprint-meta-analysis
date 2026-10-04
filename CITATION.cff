@@ -2,6 +2,10 @@ cff-version: 1.2.0
 message: "If you use these materials, please cite the associated article and repository."
 title: "Reproducibility materials for Effects of Flywheel Resistance Training on Standing-Start Linear Sprint Performance: A Systematic Review and Meta-Analysis"
 type: dataset
+version: "1.0.0"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.22753677
+repository-code: "https://github.com/Hot-death/flywheel-sprint-meta-analysis"
 authors:
   - family-names: "Jiang"
     given-names: "Yijin"

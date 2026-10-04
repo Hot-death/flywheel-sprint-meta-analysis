@@ -58,7 +58,7 @@ x$Hedges_g_source_precision <- x$Hedges_cP_reconstructed *
    x$Pooled_SDpre_reconstructed)
 
 x$Hedges_g_analysis_reconstructed <- ifelse(
-  x$Analysis_Precision_Rule == "round_g_to_3dp_then_recompute_vi",
+  x$Precision_Rule == "three_decimal_g_then_recompute_vi",
   round(x$Hedges_g_source_precision, 3),
   x$Hedges_g_source_precision
 )
@@ -74,12 +74,12 @@ calc_vi <- function(g) {
 x$vi_source_precision <- calc_vi(x$Hedges_g_source_precision)
 x$vi_analysis_reconstructed <- calc_vi(x$Hedges_g_analysis_reconstructed)
 
-x$Delta_g_vs_frozen <- x$Hedges_g_analysis_reconstructed - x$Frozen_Hedges_g
-x$Delta_vi_vs_frozen <- x$vi_analysis_reconstructed - x[["Frozen_vi_r0.70"]]
+x$Delta_g_vs_reference <- x$Hedges_g_analysis_reconstructed - x$Reference_Hedges_g
+x$Delta_vi_vs_reference <- x$vi_analysis_reconstructed - x[["Reference_vi_r0.70"]]
 
 x$Validation_Status <- ifelse(
-  abs(x$Delta_g_vs_frozen) < 1e-12 &
-  abs(x$Delta_vi_vs_frozen) < 1e-12,
+  abs(x$Delta_g_vs_reference) < 1e-12 &
+  abs(x$Delta_vi_vs_reference) < 1e-12,
   "PASS", "CHECK"
 )
 
@@ -87,9 +87,9 @@ keep <- c(
   "Final_Effect_ID","Final_Order","Study","Contrast","Distance_m",
   "MeanChange_FRT_used","MeanChange_Comparator_used","df",
   "Pooled_SDpre_reconstructed","Hedges_cP_reconstructed",
-  "Hedges_g_source_precision","vi_source_precision","Analysis_Precision_Rule",
+  "Hedges_g_source_precision","vi_source_precision","Precision_Rule",
   "Hedges_g_analysis_reconstructed","vi_analysis_reconstructed",
-  "Frozen_Hedges_g","Frozen_vi_r0.70","Delta_g_vs_frozen","Delta_vi_vs_frozen",
+  "Reference_Hedges_g","Reference_vi_r0.70","Delta_g_vs_reference","Delta_vi_vs_reference",
   "Validation_Status"
 )
 

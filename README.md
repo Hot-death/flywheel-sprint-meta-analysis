@@ -1,6 +1,6 @@
 # Reproducibility materials
 
-**Effects of Flywheel Resistance Training on Standing-Start Linear Sprint Performance: A Systematic Review and Meta-Analysis**
+**Flywheel resistance training and standing-start linear sprint performance: a systematic review and meta-analysis**
 
 This repository contains the data, code, reference results, searches, screening decisions, risk-of-bias data, and figures supporting the systematic review and meta-analysis.
 

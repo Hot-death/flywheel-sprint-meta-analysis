@@ -4,8 +4,7 @@
 Dataset
 
 ## Title
-Reproducibility materials for Effects of Flywheel Resistance Training on Standing-Start Linear Sprint Performance: A Systematic Review and Meta-Analysis
-
+Reproducibility materials for Flywheel resistance training and standing-start linear sprint performance: a systematic review and meta-analysis
 ## Creators
 1. Yijin Jiang — School of Strength and Conditioning, Beijing Sport University — ORCID 0009-0001-4469-3326
 2. Ziyan Yan — School of Physical Education, Guangzhou Sport University — ORCID 0009-0000-2047-8667

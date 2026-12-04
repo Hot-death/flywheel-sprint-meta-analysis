@@ -1,0 +1,23 @@
+
+Effect
+                Hypothesis  Prior prob. Post. prob. Inclusion BF error%(Inclusion BF)
+Spike(0)        Null              0.500       0.661        1.952                3.553
+Normal(0, 0.71) Alternative       0.500       0.339        0.512                3.553
+
+Heterogeneity
+                        Hypothesis  Prior prob. Post. prob. Inclusion BF error%(Inclusion BF)
+Spike(0)                Null              0.500       0.000        0.000              100.001
+Normal(0, 0.35)[0, Inf] Alternative       0.500       1.000   149999.000              100.001
+
+Publication Bias
+                                Hypothesis  Prior prob. Post. prob. Inclusion BF error%(Inclusion BF)
+None                            Null              0.500       0.122        0.139                6.147
+omega[two-sided: .05]           Alternative       0.042       0.003        0.061                7.302
+omega[two-sided: .05, .1]       Alternative       0.042       0.000        0.010               14.359
+omega[one-sided: .05]           Alternative       0.042       0.001        0.033                9.229
+omega[one-sided: .025, .05]     Alternative       0.042       0.000        0.010               13.886
+omega[one-sided: .05, .5]       Alternative       0.042       0.021        0.482                3.959
+omega[one-sided: .025, .05, .5] Alternative       0.042       0.012        0.283                5.064
+PET                             Alternative       0.125       0.371        4.124                2.796
+PEESE                           Alternative       0.125       0.470        6.198                2.844
+

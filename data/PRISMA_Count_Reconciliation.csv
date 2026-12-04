@@ -1,0 +1,41 @@
+﻿Path,Node,Count,Basis
+Formal,Raw records,467,Historical freeze
+Formal,Duplicates,303,Historical freeze
+Formal,Screened,164,Historical freeze
+Formal,Title/abstract excluded,111,Historical freeze
+Formal,Not sought: secondary or registry,9,Historical freeze
+Formal,Sought,44,Historical freeze
+Formal,Not retrieved,2,Historical freeze
+Formal,Assessed,42,Historical freeze
+Formal,Full text excluded,1,Historical freeze
+Formal,Retained reports under historical scope,41,Historical freeze
+Update,Raw records,1900,Historical raw export
+Update,Internal duplicates,1006,Update search deduplication crosswalk
+Update,Overlap with original,173,Update search deduplication crosswalk
+Update,Consensus classification,721,Update screening consensus
+Update,Excluded,706,Update screening consensus
+Update,Secondary,10,Update screening consensus
+Update,Include classification,5,Update screening consensus; three standing-start eligible clusters
+Citation,Raw link occurrences,3312,Historical citation link reconciliation
+Citation,Repeated seed-direction-work links,103,Historical citation link reconciliation
+Citation,Distinct links,3209,Historical citation link reconciliation
+Citation,Multiple links per work ID,1465,Historical citation link reconciliation
+Citation,Unique work IDs,1744,Historical citation screening record
+Citation,Matches to previous database records,146,"144 original matched IDs incl CIT-1643 + 2 recovered matches CIT-0512/CIT-1136; 146 IDs, not necessarily 146 distinct reports"
+Citation,Nonmatching work IDs,1598,1744-146
+Citation,New study primary reports,5,Final consensus
+Citation,Additional result-bearing report within existing study,1,CIT-0547
+Citation,Not in direct primary report set,1592,1598-6; includes unresolved and companion reports; NOT a stage-specific exclusion count
+Citation,Reports sought / assessed / full-text excluded,NR,Individual stage events not recoverable
+Registry,Raw results,209,Six Other terms queries
+Registry,Internal duplicate records,33,NCT deduplication
+Registry,Unique NCT IDs,176,209-33
+Registry,Matches with prior database records,5,Exact NCT ID
+Registry,Nonmatching IDs,171,176-5; no additional exact ID or title match found in supplied citation/update tables
+Registry,Additional independent eligible studies,0,Final included set confirmed by authors
+Final,Independent included studies,35,27 formal + 3 update + 5 citation
+Final,Primary eligible reports directly used for synthesis,36,35 anchors + Muñoz thesis
+Final,Identified linked ancillary reports/registrations,7,5 companion reports + 2 registry records; separate from direct report count
+Final,Quantitative studies,33,Frozen analysis
+Final,Narrative-only studies,2,Frozen analysis
+Final,Effect estimates,62,Frozen analysis

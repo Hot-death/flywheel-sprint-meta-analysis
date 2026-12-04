@@ -1,8 +1,0 @@
-﻿Domain,Final judgment,Downgrade,Basis
-ROB-ME overall (complementary),Some concerns,—,Five eligible study clusters remained nonquantitative; asymmetry diagnostics were imprecise.
-Risk of bias,Serious,−1,Risk-of-bias concerns were common across the assessed primary sprint results; the 46-effect/24-cluster restricted estimate remained FRT-favorable.
-Inconsistency,Serious,−1,"The primary prediction interval included zero, and heterogeneity varied across correlation assumptions."
-Indirectness,Not serious,0,"The outcome matched the review question; excluding studies with a documented ≥1.0 m pre-gate start changed the estimate from g = 0.220 to 0.300, and the CR2 95% CI still excluded zero."
-Imprecision,Not serious,0,"The CR2 95% CI excluded zero, as did all 16 covariance-scenario CR2 95% CIs. No sprint-specific minimally important difference was prespecified."
-Publication bias,Serious,−1,"ROB-ME was Some concerns; RoBMA publication-bias inclusion BFs were >1 at all prior scales (1.633–3.836), model-averaged effects were 0.032–0.083 with all 95% CrIs including zero, and the PET point estimate was negative but imprecise."
-GRADE overall,Very low (⊕◯◯◯),−3 total,"Downgraded one level each for risk of bias, inconsistency, and publication bias."

@@ -1,0 +1,18 @@
+﻿node,count,derivation,status
+Database records identified,467,PubMed 77 + Embase 72 + Scopus 112 + WoS 141 + SPORTDiscus 65,Frozen
+Duplicate records removed,303,301 automated + 2 manual duplicate merges,Frozen
+Unique records screened,164,467 − 303,Frozen
+Records excluded at title/abstract,111,Master Final_Status = Title/abstract excluded,Frozen
+Registry / ongoing records,3,Tracked outside report-retrieval flow,Frozen
+Review-relevant records after TA,50,164 − 111 − 3,Frozen
+Reports sought for retrieval,44,42 full texts assessed + 2 not retrieved,Frozen
+Reports not retrieved,2,PM-062 + MDB-042,Frozen
+Reports assessed at full text,42,Master Retrieval_Status = Full text assessed,Frozen
+Full-text excluded,1,PM-008,Frozen
+Reports retained after full-text assessment,41,30 Primary + 3 Sensitivity/secondary + 8 Secondary only,Frozen
+Primary meta-analysis reports,30,Eligible chronic flywheel vs non-flywheel comparator with single-bout linear sprint,Include
+Primary independent study clusters,30,Study-cluster mapping found no duplicate primary cohorts after report-family handling,30 independent clusters
+Sensitivity / secondary,3,Retained outside pure-flywheel primary pool,Exclude from main pool
+Secondary only — full text assessed,8,Retained for secondary synthesis,Exclude from main pool
+Secondary only — TA-only / not sought for primary,6,Retained contextually; no primary full-text retrieval,Exclude from main pool
+Report not retrieved,2,Eligibility cannot be finalized from full text,Do not count as excluded

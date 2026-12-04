@@ -1,0 +1,7 @@
+# OpenAlex execution archive, 30 November 2026
+
+The raw response and execution records are preserved from the 30 November 2026 search archive. The original ZIP member timestamps range from 20:24:46 to 20:28:08 on 30 November 2026 for execution files (the two seed preparation CSVs predate the run). The API log does not contain per-request timestamps or a timezone offset. The timestamp manifest records original ZIP member metadata, not API server timestamps.
+
+All 146 request log rows report OK / HTTP 200. Of 40 seeds, 39 were resolved; RV006 remained unresolved. All 39 forward paths completed indexed retrieval. Backward paths: 34 complete indexed, 3 partial, 2 sparse. Backward expected 1,615, retrieved 1,612; forward expected and retrieved 1,597. The 3,209 distinct seed-direction-work links yield 1,744 distinct OpenAlex Work IDs, exactly matching the reconciliation ledger. The run archive does not itself establish the earlier 3,312 raw link occurrences or individual historical screening stages. Coverage is limited to indexed citations.
+
+The original query script and seed preparation inputs are in `code/run_citation_search.ps1` and `data/search/`. To rerun the archived Windows PowerShell search script (not required for statistical reproduction), copy `Seeds_Flat.csv` into the same directory as the script and supply your own OpenAlex API key via `OPENALEX_API_KEY`. A future run may return different indexed records. No credential is provided here.

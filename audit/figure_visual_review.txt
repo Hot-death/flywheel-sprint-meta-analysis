@@ -1,6 +1,0 @@
-All three reproduced PDFs rendered and visually inspected.
-One page each; no clipped labels or overlapping text observed.
-Figure 1 includes the separate two-study secondary outcome branch and final 33/28/53/5 counts.
-Figure 2 shows 53 effects, pooled CR2 CI and prediction interval.
-Figure 3 contains three restriction groups and 13/16, 14/16, 11/16 PI counts.
-Analytical reconstruction figures; original publication-layout figures remain unchanged.

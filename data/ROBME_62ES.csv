@@ -1,0 +1,12 @@
+﻿Item,Assessment topic,Answer,Supporting evidence
+3.1,Eligibility restricted to inception cohort,N,Unregistered and retrospectively registered studies were eligible.
+3.2,Identification of all eligible studies independently of results,PN,There was no inception cohort; database and citation searching do not guarantee identification independent of results.
+3.3,Completeness of a result-independent cohort search,,Not applicable given response to 3.2.
+4.1,Likely result-dependent unavailability in identified studies,PN,Timmins et al. (2021) and Canós et al. (2022) measured eligible outcomes but did not report sufficient data for pooling. Insufficient reporting does not establish result-dependent suppression.
+4.2,Potential material impact of selective non-reporting identified in 4.1,,Not applicable given response to 4.1.
+4.3,Uncertain whether an eligible result was generated in identified eligible studies,N,All 35 included study clusters measured eligible sprint outcomes; 33 contribute estimates and two lack usable estimates. Unknown additional contrasts cannot be ruled out.
+4.4,Impact of potentially omitted results in 4.3,,Not applicable given response to 4.3.
+4.5,Potential for missing eligible studies related to results,Y,No inception cohort was available; eligible unpublished or unretrieved studies may be missing. Unretrieved records were not assumed eligible. Two registrations (NCT06985810 and NCT07567066) remained potential missing evidence; eligibility or results were not fully established.
+4.6,Likelihood of eligible results in unidentified studies,NI,Eligibility and outcome data of unidentified studies cannot be determined.
+4.7,Observed pattern compatible with systematic missingness,PN,"SMD-aware slope −0.212 (p = 0.786); Egger slope 2.350 (p = 0.133). The confidence intervals include zero, but these diagnostics cannot exclude missing-evidence bias."
+4.8,Sensitivity analyses suggest biased pooled estimate due to missing results,PY,"Bias inclusion BFs 4.236–11.052; RoBMA means 0.005–0.046, with all 95% CrIs including zero, compared with primary g = 0.276. These results do not identify selective publication as the mechanism."

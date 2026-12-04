@@ -1,0 +1,5 @@
+PASS: all numerical and input alignment checks completed.
+Scope: six-model original REML/CR2 refit; not a new 15-model audit or RoBMA analysis.
+Study-level RoB consensus used without alteration.
+Historical stage-specific counts not imputed.
+All text positions checked on each output device. Differentiated statistical line weights; generic 2 pt line guideline not certified. Physical page layout depends on publication scaling.

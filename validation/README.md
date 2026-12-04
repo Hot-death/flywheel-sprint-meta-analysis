@@ -1,0 +1,3 @@
+# Native R validation, 4 December 2026
+
+Three validation runs reproduced frequentist analyses and figures from frozen effect-level estimates. Each passed 255 model comparisons, 56 figure checks and 102 Figure 3 comparisons. The 15-model comparison differences were zero. RoBMA was not refitted; archived Bayesian outputs and diagnostics are retained. The validation records predate documentation and metadata harmonization in the published dataset. The numerical inputs, model estimates and figure images were preserved; the cleaned entrypoints have not been re-executed after removal of local paths and nonanalytical fields.

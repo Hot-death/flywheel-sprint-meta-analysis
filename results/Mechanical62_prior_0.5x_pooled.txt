@@ -1,0 +1,5 @@
+
+Pooled Effect Size
+    Mean Median  0.025 0.975
+mu 0.046  0.000 -0.310 0.359
+

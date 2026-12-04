@@ -1,48 +1,35 @@
-# Reproducibility materials
+# Reproducibility materials — version 1.2.0
 
-**Flywheel resistance training and standing-start linear sprint performance: a systematic review and meta-analysis**
+**Effects of Flywheel Resistance Training on Standing-Start Linear Sprint Performance: A Systematic Review and Meta-Analysis**
 
-This repository contains the data, code, reference results, searches, screening decisions, risk-of-bias data, and figures supporting the systematic review and meta-analysis.
+The revised dataset comprises 35 eligible study clusters (36 direct evidence reports and seven ancillary linked records). Of these, 33 clusters contribute 62 dependent effect estimates, with a sum of 858 across 74 distinct within-study analytic arms. Two clusters are included in the narrative synthesis only. The three-level random-effects estimate is Hedges' g = 0.276 (study-clustered CR2 95% CI 0.129–0.423; 95% prediction interval −0.295–0.847; generalized I² 56.7%; p = 0.000612). Certainty of evidence is very low. RoBMA model-averaged effects range from 0.005 to 0.046; all 95% credible intervals include zero.
 
-## Evidence base
+## Reproduction
 
-- 33 eligible study clusters
-- 28 quantitative study clusters (780 participants in the analytic groups)
-- 53 primary standing-start sprint effects
-- 5 eligible nonquantitative study clusters
+R 4.5.3, metafor 5.0-1 and clubSandwich 0.7.0. From the repository root:
 
-Primary pooled result: Hedges g = 0.220; CR2 95% CI 0.079 to 0.361; 95% prediction interval -0.236 to 0.676; generalized I² = 47.4%; Q_E(52) = 94.49, p < 0.001. Positive values favor flywheel resistance training. In the multilevel robust Bayesian sensitivity analysis, model-averaged effects were 0.032 to 0.083 and all 95% credible intervals included zero. Certainty of evidence (GRADE): very low.
+```r
+source("code/run.R", encoding = "UTF-8")
+source("code/run_figures.R", encoding = "UTF-8")
+```
+
+The first entrypoint reproduces frequentist analyses from frozen effect-level inputs. The second regenerates Figures 1–3 and supplementary figures S1–S3. Outputs are written to `reproduced/`. The optional Bayesian analysis uses RoBMA 4.0.0, BayesTools 0.3.0 and JAGS (`FLYWHEEL_RUN_ROBMA=1`). Original Bayesian summaries and diagnostic warnings are supplied. The 4 December 2026 validation comprised three frequentist and figure runs; each passed 255 model comparisons, 56 figure checks and 102 Figure 3 comparisons. RoBMA was not refitted in those runs. Reproduction begins with frozen effect-level estimates, not full de novo extraction from the source reports. Two Korkmaz group baseline SDs remain unavailable for re-verification; no values were imputed.
 
 ## Contents
 
-- `data/` — analytical data, estimator inputs, study characteristics, risk of bias, search material, and screening decisions
-- `code/` — R scripts for effect reconstruction, meta-analysis, sensitivity analyses, diagnostics, figures, and checks
-- `results/` — reference machine-readable results
-- `figures/` — article figures (Figures 1–3) and supplementary figures (Figures S1–S2)
-- `docs/` — methods, data dictionary, search notes, repository scope, and effect reconstruction details
-- `environment/` — verified package versions for the local reproducibility run
-- `reproducibility/` — final-dataset RoBMA rerun evidence, fitted objects, exact rerun input, session information, and SHA-256 provenance
+- `data/`: analysis inputs, study–report mapping, search strategies, screening dispositions, RoB, ROB-ME and GRADE assessments, baseline SD provenance.
+- `code/`: statistical models, figure generation and citation-search code.
+- `results/`: reference estimates and diagnostics.
+- `figures/`: six figures and captions.
+- `environment/` and `validation/`: R session information and numerical validation records.
+- `docs/`: data dictionary, search provenance, protocol amendments and licence scope.
 
-## Reproduce
+## Search and registration
 
-Verified local environment: R 4.5.3 (Windows UCRT), metafor 5.0.1, clubSandwich 0.7.0, RoBMA 4.0.0. From the repository root:
+Formal database search: 26 August 2026; database update: 1 September 2026; ClinicalTrials.gov and OpenAlex citation searches: 30 November 2026. OpenAlex coverage was incomplete for three backward paths and sparse for two; 39 of 40 seeds were resolved. Independent WHO ICTRP results were not fully retrieved. Unrecoverable historical stage counts were not estimated. Registry exports contain identifiers, titles and URLs. See `docs/Search_Provenance.md` for search accounting.
 
-```r
-source(file.path("code", "run.R"))
-```
-
-The run reconstructs the 53 effects, fits the primary, sensitivity, moderator, covariance-grid, leave-one-out, small-study, and influence analyses, draws analytical versions of Figures 1–3 and S1–S2, and checks the results against the reported values. New results and figures are written to `reproduced/`.
-
-The robust Bayesian meta-analysis (RoBMA 4.0.0; requires JAGS) is run separately with `code/robma.R`; its reference output is `results/robma_prior_sensitivity.csv`. A completed reproducibility rerun on the final 53-effect/28-cluster dataset is archived in `reproducibility/robma_final_rerun/`, including the exact exported rerun input, three fitted RDS objects, model summaries, Windows session information, execution provenance, and SHA-256 hashes.
-
-## Registration
-
-OSF registration (retrospective): https://doi.org/10.17605/OSF.IO/P7F3X
+Retrospective OSF registration: https://doi.org/10.17605/OSF.IO/P7F3X. Version 1.2.0 supersedes the original 53-effect analysis. The protocol amendment record is in `docs/OSF_Revision_Update.md`.
 
 ## Licence
 
-Data, results, documentation, and figures: CC BY 4.0. Code: MIT.
-
-## Keywords
-
-flywheel training; resistance training; sprinting; speed; isoinertial training; athletic performance
+Author-owned code is MIT-licensed; author-created data, documentation, results and figures are CC BY 4.0 where the authors hold the requisite rights. Third-party materials retain applicable source-specific terms. Source participant-level rows and third-party full-text publications are not included.

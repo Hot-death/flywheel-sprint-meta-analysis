@@ -1,0 +1,5 @@
+
+Conditional Pooled Effect Size
+    Mean Median  0.025 0.975
+mu 0.036  0.104 -0.659 0.401
+

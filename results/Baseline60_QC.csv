@@ -1,0 +1,10 @@
+"metric","absolute_difference","tolerance","pass"
+"estimate",1.2267964422108e-13,1e-06,TRUE
+"cr2_se",4.26783608453718e-13,1e-06,TRUE
+"df",4.88117990471437e-10,1e-05,TRUE
+"ci_lower",6.39835406879286e-13,1e-06,TRUE
+"ci_upper",8.84237127962706e-13,1e-06,TRUE
+"p_value",3.06645984646248e-14,1e-06,TRUE
+"pi_lower",3.24968940645931e-11,1e-06,TRUE
+"pi_upper",3.27412541523131e-11,1e-06,TRUE
+"generalized_I2",2.81917067468385e-09,1e-04,TRUE

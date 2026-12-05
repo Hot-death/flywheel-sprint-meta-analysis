@@ -33,7 +33,7 @@ The distribution manifest can be checked with `python code/verify_archive.py`.
 
 ## Search and documentation
 
-Formal database search: 26 August 2026; database update: 1 September 2026; ClinicalTrials.gov and OpenAlex: 30 November 2026; WHO ICTRP and the Fan et al. reference-list check: 5 December 2026. Incomplete citation retrieval and unrecoverable historical stage counts are documented in `docs/Search_Provenance.md`. Retrospective OSF registration: https://doi.org/10.17605/OSF.IO/P7F3X. The dated amendment is in `docs/OSF_Revision_Update.md`. The preceding public release is https://doi.org/10.5281/zenodo.22753677; no v1.2.1 DOI is asserted here.
+Formal database search: 26 August 2026; database update: 1 September 2026; ClinicalTrials.gov and OpenAlex: 30 November 2026; WHO ICTRP and the Fan et al. reference-list check: 5 December 2026. Incomplete citation retrieval and unrecoverable historical stage counts are documented in `docs/Search_Provenance.md`. Retrospective OSF registration: https://doi.org/10.17605/OSF.IO/P7F3X. The dated amendment is in `docs/OSF_Revision_Update.md`. Version 1.2.1 is assigned the DOI https://doi.org/10.5281/zenodo.24860572. The preceding public release is https://doi.org/10.5281/zenodo.22753677. The concept DOI for the version series is https://doi.org/10.5281/zenodo.22753676.
 
 ## Contents and licensing
 

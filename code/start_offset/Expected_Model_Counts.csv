@@ -1,0 +1,13 @@
+coding,scenario,effects,study_clusters
+historical,Primary,62,33
+historical,Exclude_ge1m,51,27
+historical,Known_lt1m,29,14
+historical,Offset_slope,39,19
+strict,Primary,62,33
+strict,Exclude_ge1m,55,29
+strict,Known_lt1m,31,16
+strict,Offset_slope,37,19
+alt_deHoyo,Primary,62,33
+alt_deHoyo,Exclude_ge1m,51,27
+alt_deHoyo,Known_lt1m,31,16
+alt_deHoyo,Offset_slope,41,21

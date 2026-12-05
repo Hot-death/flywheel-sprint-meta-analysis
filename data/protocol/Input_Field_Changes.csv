@@ -1,0 +1,39 @@
+effect_id,study,field,old,new,reason
+E004,"Xue et al., 2025",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E006,"Arsenis et al., 2021",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E007,"Arsenis et al., 2021",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E008,"Maroto-Izquierdo et al., 2017",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E010,"de Hoyo et al., 2015b",start_offset_class,at_least_1_m,unclear,consensus classification correction
+E010,"de Hoyo et al., 2015b",start_offset_reported_m,1.0,,consensus classification correction
+E010,"de Hoyo et al., 2015b",nominal_offset_m,1,,consensus classification correction
+E010,"de Hoyo et al., 2015b",start_offset_ge_1m,yes,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E011,"de Hoyo et al., 2015b",start_offset_class,at_least_1_m,unclear,consensus classification correction
+E011,"de Hoyo et al., 2015b",start_offset_reported_m,1.0,,consensus classification correction
+E011,"de Hoyo et al., 2015b",nominal_offset_m,1,,consensus classification correction
+E011,"de Hoyo et al., 2015b",start_offset_ge_1m,yes,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E014,"Madruga-Parera et al., 2022",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E015,"Peng et al., 2025",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E023,"Tan et al., 2025",start_offset_class,unclear,below_1_m,consensus classification correction
+E023,"Tan et al., 2025",start_offset_reported_m,,0.5,consensus classification correction
+E023,"Tan et al., 2025",nominal_offset_m,,0.5,consensus classification correction
+E026,"O'Brien et al., 2020",start_offset_class,unclear,below_1_m,consensus classification correction
+E026,"O'Brien et al., 2020",start_offset_reported_m,,0.5,consensus classification correction
+E026,"O'Brien et al., 2020",nominal_offset_m,,0.5,consensus classification correction
+E027,"de Hoyo et al., 2015a",start_offset_class,at_least_1_m,unclear,consensus classification correction
+E027,"de Hoyo et al., 2015a",start_offset_reported_m,1.0,,consensus classification correction
+E027,"de Hoyo et al., 2015a",nominal_offset_m,1,,consensus classification correction
+E027,"de Hoyo et al., 2015a",start_offset_ge_1m,yes,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E028,"Sagelv et al., 2020",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E029,"Coratella et al., 2019",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E030,"Coratella et al., 2019",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E034,"Vázquez Romero et al., 2024",start_offset_ge_1m,no,yes,derived compatibility flag synchronized to strict class; not used for fitting
+E035,"Vázquez Romero et al., 2024",start_offset_ge_1m,no,yes,derived compatibility flag synchronized to strict class; not used for fitting
+E038,"de Hoyo et al., 2015a",start_offset_class,at_least_1_m,unclear,consensus classification correction
+E038,"de Hoyo et al., 2015a",start_offset_reported_m,1.0,,consensus classification correction
+E038,"de Hoyo et al., 2015a",nominal_offset_m,1,,consensus classification correction
+E038,"de Hoyo et al., 2015a",start_offset_ge_1m,yes,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E045,"Arsenis et al., 2021",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E046,"Arsenis et al., 2021",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E047,"Saez de Villareal et al., 2023",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E048,"Saez de Villareal et al., 2023",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting
+E052,"Sagelv et al., 2020",start_offset_ge_1m,no,unknown,derived compatibility flag synchronized to strict class; not used for fitting

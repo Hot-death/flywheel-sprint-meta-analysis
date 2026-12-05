@@ -1,0 +1,7 @@
+﻿Query,Web_records,XML_rows,CSV_rows,Unique_main_IDs,Export_timestamp_as_reported,ID_match
+flywheel,32,31,31,31,12/05/2026 01:37:39,PASS
+isoinertial,9,9,9,9,12/05/2026 01:40:12,PASS
+iso-inertial,2,2,2,2,12/05/2026 01:40:51,PASS
+rotational inertia,1,1,1,1,12/05/2026 01:41:17,PASS
+inertial resistance,10,10,10,10,12/05/2026 01:41:46,PASS
+eccentric overload,27,26,26,26,12/05/2026 01:42:11,PASS

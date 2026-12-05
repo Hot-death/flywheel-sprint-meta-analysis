@@ -1,0 +1,10 @@
+"scenario","metric","reproduced","reference","absolute_difference","tolerance","pass"
+"Strict_primary_identity","estimate",0.276182419370349,0.276182419370349,0,1e-06,TRUE
+"Strict_primary_identity","cr2_se",0.0719791472563087,0.0719791472563087,0,1e-06,TRUE
+"Strict_primary_identity","df",29.3755980655784,29.3755980655784,0,1e-05,TRUE
+"Strict_primary_identity","ci_lower",0.129050250916827,0.129050250916827,0,1e-06,TRUE
+"Strict_primary_identity","ci_upper",0.423314587823872,0.423314587823872,0,1e-06,TRUE
+"Strict_primary_identity","p_value",0.000611930524804712,0.000611930524804712,0,1e-06,TRUE
+"Strict_primary_identity","pi_lower",-0.29472983888412,-0.29472983888412,0,1e-06,TRUE
+"Strict_primary_identity","pi_upper",0.847094677624819,0.847094677624819,0,1e-06,TRUE
+"Strict_primary_identity","generalized_I2",56.7279060920382,56.7279060920382,0,1e-04,TRUE

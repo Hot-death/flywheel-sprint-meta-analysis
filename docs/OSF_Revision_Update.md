@@ -1,6 +1,6 @@
 # Retrospective registration amendment / revision record
 
-Dated 4 December 2026. Original OSF registration: https://doi.org/10.17605/OSF.IO/P7F3X. This document records changes made after the original registration; it is not a prospective protocol or a replacement for the original SAP.
+Dated 5 December 2026 (supplement to the 4 December record). Original OSF registration: https://doi.org/10.17605/OSF.IO/P7F3X. This document records changes made after the original registration; it is not a prospective protocol or a replacement for the original SAP.
 
 ## Timeline
 
@@ -9,7 +9,7 @@ Dated 4 December 2026. Original OSF registration: https://doi.org/10.17605/OSF.I
 - 29 August 2026: retrospective OSF registration (43 effects from 24 study clusters at registration).
 - 1 September 2026: high-sensitivity five-database update (1,900 records, 721 new records classified).
 - 4 October 2026: original manuscript submitted (33 eligible clusters; 28 quantitative clusters; 53 effects).
-- 30 November 2026: revision-stage backward/forward citation searching in OpenAlex, independent ClinicalTrials.gov searching, and follow-up author contacts. OpenAlex: 39 of 40 seeds resolved, 3 partial and 2 sparse backward paths; 3,209 distinct links, 1,744 unique Work IDs, 146 matched to prior database records. ClinicalTrials.gov: 209 retrieved rows, 176 unique NCT IDs; six separate Other terms queries without filters. Complete independent WHO ICTRP results were not obtained.
+- 30 November 2026: revision-stage backward/forward citation searching in OpenAlex, independent ClinicalTrials.gov searching, and follow-up author contacts. OpenAlex: 39 of 40 seeds resolved, 3 partial and 2 sparse backward paths; 3,209 distinct links, 1,744 unique Work IDs, 146 matched to prior database records. ClinicalTrials.gov: 209 retrieved rows, 176 unique NCT IDs; six separate Other terms queries without filters. Independent WHO ICTRP retrieval was incomplete at this date; the 5 December search is documented below.
 - 2 December 2026: revised 62-effect models fitted.
 - 4 December 2026: author-side frequentist and figure reproduction validated; amendment record prepared.
 
@@ -22,4 +22,13 @@ Dated 4 December 2026. Original OSF registration: https://doi.org/10.17605/OSF.I
 5. Adopted g = 0.20 during revision as a conventional post hoc standardized practical-reference value, not a prespecified or validated sprint-specific minimum worthwhile difference. Updated GRADE judgments and reported tool-specific risk-of-bias domains; the certainty rating is very low. The revised pooled effect is g = 0.276 (CR2 95% CI 0.129–0.423; PI −0.295–0.847; generalized I² 56.7%).
 6. Archived revised frozen inputs, code, reference results, screening documentation, six figures and native R validation. The 4 December 2026 default validation reproduced the frequentist analyses and figures, not new RoBMA fits or complete extraction from original publications. Archived Bayesian summaries and diagnostic warnings remain available.
 
-These updates document revision-stage decisions transparently. They do not change the original registration date or imply prospective registration. Revised reproducibility dataset: version 1.2.0.
+These updates document revision-stage decisions transparently. They do not change the original registration date or imply prospective registration. The preceding reproducibility dataset was version 1.2.0.
+
+
+## Supplementary amendment, 5 December 2026
+
+1. Six WHO ICTRP queries returned 81 hits, 79 exported records and 68 distinct main registration IDs. The union with ClinicalTrials.gov contained 212 IDs (32 exact matches); three potentially relevant registrations remain unresolved. The Fan et al. reference-list check screened 76 references and identified no additional confirmed eligible independent study. The original registry exports and screenshots are retained by the authors. The revised report mapping comprises 36 direct reports and nine ancillary records.
+2. The nominal start-offset definition and evidence rules were clarified after registration. Two contrasts (O’Brien and Tan) were assigned 0.50 m; four de Hoyo contrasts were classified as unclear under the strict definition. The 1 m threshold remains a post hoc operational criterion. A separate sensitivity analysis restores the de Hoyo historical coding. All 62 effect estimates and their sampling variances remain unchanged.
+3. Agreement on the classification was reported by the authors before the 5 December native R refit. The strict exclusion model comprises 55 effects from 29 studies (g = 0.273, 95% CR2 CI 0.157 to 0.389; PI −0.014 to 0.561); the documented-below-1-m model comprises 31 effects from 16 studies (g = 0.267, 95% CR2 CI 0.110 to 0.423). The continuous slope is 0.007 per 0.10 m (37 effects, 19 studies; 95% CR2 CI −0.190 to 0.203). The primary model and archived Bayesian estimates remain unchanged. The strict offset rules and archived results are included in version 1.2.1.
+
+This dated record documents retrospective changes and does not amend the original registration timestamp or imply prospective prespecification. Version-specific DOI to be recorded after deposition.

@@ -1,35 +1,47 @@
-# Reproducibility materials — version 1.2.0
+# Reproducibility materials — version 1.2.1
 
 **Effects of Flywheel Resistance Training on Standing-Start Linear Sprint Performance: A Systematic Review and Meta-Analysis**
 
-The revised dataset comprises 35 eligible study clusters (36 direct evidence reports and seven ancillary linked records). Of these, 33 clusters contribute 62 dependent effect estimates, with a sum of 858 across 74 distinct within-study analytic arms. Two clusters are included in the narrative synthesis only. The three-level random-effects estimate is Hedges' g = 0.276 (study-clustered CR2 95% CI 0.129–0.423; 95% prediction interval −0.295–0.847; generalized I² 56.7%; p = 0.000612). Certainty of evidence is very low. RoBMA model-averaged effects range from 0.005 to 0.046; all 95% credible intervals include zero.
+This version documents 35 eligible study clusters, 36 direct evidence reports and nine ancillary linked records. The quantitative synthesis comprises 62 dependent effects from 33 clusters, with a sum of 858 participants across 74 distinct within-study analytic arms. Two clusters contribute narrative evidence only. The primary three-level REML estimate is Hedges’ g = 0.276 (study-clustered CR2 95% CI 0.129 to 0.423; 95% prediction interval −0.295 to 0.847; generalized I² 56.7%). The certainty of evidence is very low. Archived RoBMA model-averaged estimates range from 0.005 to 0.046, with credible intervals including zero.
+
+## Revision of start-offset analyses
+
+The nominal start offset is the horizontal distance between the protocol-defined stationary reference position and the first timing gate initiating timing. Distances referenced to ground markings are accepted only when the relationship to the first timing gate is established. The post hoc 1 m threshold is operational rather than physiological. Exclusion of documented offsets ≥1 m yielded g = 0.273 (55 effects, 29 studies; 95% CR2 CI 0.157 to 0.389; 95% PI −0.014 to 0.561). Restriction to documented offsets below 1 m yielded g = 0.267 (31 effects, 16 studies; 95% CR2 CI 0.110 to 0.423; 95% PI 0.099 to 0.435). The exploratory continuous-offset slope was 0.007 per additional 0.10 m (37 effects, 19 studies; 95% CR2 CI −0.190 to 0.203). No change was made to primary effect estimates or sampling variances. Alternative coding of the two de Hoyo studies is reported separately.
 
 ## Reproduction
 
-R 4.5.3, metafor 5.0-1 and clubSandwich 0.7.0. From the repository root:
+From the repository root, use R 4.5.3 with metafor 5.0-1 and clubSandwich 0.7.0:
 
 ```r
 source("code/run.R", encoding = "UTF-8")
-source("code/run_figures.R", encoding = "UTF-8")
 ```
 
-The first entrypoint reproduces frequentist analyses from frozen effect-level inputs. The second regenerates Figures 1–3 and supplementary figures S1–S3. Outputs are written to `reproduced/`. The optional Bayesian analysis uses RoBMA 4.0.0, BayesTools 0.3.0 and JAGS (`FLYWHEEL_RUN_ROBMA=1`). Original Bayesian summaries and diagnostic warnings are supplied. The 4 December 2026 validation comprised three frequentist and figure runs; each passed 255 model comparisons, 56 figure checks and 102 Figure 3 comparisons. RoBMA was not refitted in those runs. Reproduction begins with frozen effect-level estimates, not full de novo extraction from the source reports. Two Korkmaz group baseline SDs remain unavailable for re-verification; no values were imputed.
+This entrypoint reproduces the four 5 December models under historical, strict and alternative coding. It writes new output under `reproduced/`. The original validated R script and reference inputs in `code/start_offset/` are unchanged. The 5 December run outputs, including historical-model and primary-identity validation, are preserved in `validation/Native_R_2026-12-05/`.
 
-## Contents
+The preceding v1.2.0 archive contains the complete original frequentist, Bayesian and figure code, inputs and reference outputs. Extract that archive separately to reproduce the unchanged non-offset analyses using its original instructions. Its offset-specific results and Figures 1 and 3 are superseded; do not substitute them for the current results. Bayesian models were not refitted for v1.2.1. The current consolidated frequentist table identifies the source of each row; Q statistics not exported by the strict analysis are left missing rather than carried over from an incompatible model.
 
-- `data/`: analysis inputs, study–report mapping, search strategies, screening dispositions, RoB, ROB-ME and GRADE assessments, baseline SD provenance.
-- `code/`: statistical models, figure generation and citation-search code.
-- `results/`: reference estimates and diagnostics.
-- `figures/`: six figures and captions.
-- `environment/` and `validation/`: R session information and numerical validation records.
-- `docs/`: data dictionary, search provenance, protocol amendments and licence scope.
+To regenerate the revised figures from the repository root, use Python with matplotlib, pandas, numpy and Pillow:
 
-## Search and registration
+```sh
+python code/figures/draw_figure1.py reproduced/figures
+python code/figures/draw_figure3.py reproduced/figures
+```
 
-Formal database search: 26 August 2026; database update: 1 September 2026; ClinicalTrials.gov and OpenAlex citation searches: 30 November 2026. OpenAlex coverage was incomplete for three backward paths and sparse for two; 39 of 40 seeds were resolved. Independent WHO ICTRP results were not fully retrieved. Unrecoverable historical stage counts were not estimated. Registry exports contain identifiers, titles and URLs. See `docs/Search_Provenance.md` for search accounting.
+Figures 2 and S1–S3 retain the v1.2.0 outputs and reproduction code. Reproduction begins with effect-level inputs, not a complete re-extraction of all original reports. Two Korkmaz baseline SDs remain unavailable for source re-verification.
 
-Retrospective OSF registration: https://doi.org/10.17605/OSF.IO/P7F3X. Version 1.2.0 supersedes the original 53-effect analysis. The protocol amendment record is in `docs/OSF_Revision_Update.md`.
+The distribution manifest can be checked with `python code/verify_archive.py`.
 
-## Licence
+## Search and documentation
 
-Author-owned code is MIT-licensed; author-created data, documentation, results and figures are CC BY 4.0 where the authors hold the requisite rights. Third-party materials retain applicable source-specific terms. Source participant-level rows and third-party full-text publications are not included.
+Formal database search: 26 August 2026; database update: 1 September 2026; ClinicalTrials.gov and OpenAlex: 30 November 2026; WHO ICTRP and the Fan et al. reference-list check: 5 December 2026. Incomplete citation retrieval and unrecoverable historical stage counts are documented in `docs/Search_Provenance.md`. Retrospective OSF registration: https://doi.org/10.17605/OSF.IO/P7F3X. The dated amendment is in `docs/OSF_Revision_Update.md`. The preceding public release is https://doi.org/10.5281/zenodo.22753677; no v1.2.1 DOI is asserted here.
+
+## Contents and licensing
+
+- `data/`: current analysis inputs, study–report mapping, evidence assessments and search documentation.
+- `code/`: current start-offset reproduction and revised figure generation.
+- `results/`: current estimates and unchanged reference diagnostics.
+- `figures/`: current six figures and captions.
+- `validation/` and `environment/`: archived numerical checks and runtime information.
+- `archive/`: unmodified preceding release for historical reproduction.
+
+Author-owned code is MIT-licensed. Author-created data, documentation, results and figures are CC BY 4.0 where the authors hold the requisite rights. Third-party materials retain their applicable terms. Third-party full texts, trial contact details and source participant-level rows are not distributed here.

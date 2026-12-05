@@ -1,4 +1,4 @@
-﻿Path,Node,Count,Basis
+Path,Node,Count,Basis
 Formal,Raw records,467,Historical freeze
 Formal,Duplicates,303,Historical freeze
 Formal,Screened,164,Historical freeze
@@ -16,8 +16,8 @@ Update,Consensus classification,721,Update screening consensus
 Update,Excluded,706,Update screening consensus
 Update,Secondary,10,Update screening consensus
 Update,Include classification,5,Update screening consensus; three standing-start eligible clusters
-Citation,Raw link occurrences,3312,Historical citation link reconciliation
-Citation,Repeated seed-direction-work links,103,Historical citation link reconciliation
+Citation,Raw link occurrences,3312,Historical reconciliation only; not independently established by the archived OpenAlex run
+Citation,Repeated seed-direction-work links,103,Historical reconciliation only; not independently established by the archived OpenAlex run
 Citation,Distinct links,3209,Historical citation link reconciliation
 Citation,Multiple links per work ID,1465,Historical citation link reconciliation
 Citation,Unique work IDs,1744,Historical citation screening record
@@ -35,7 +35,18 @@ Registry,Nonmatching IDs,171,176-5; no additional exact ID or title match found 
 Registry,Additional independent eligible studies,0,Final included set confirmed by authors
 Final,Independent included studies,35,27 formal + 3 update + 5 citation
 Final,Primary eligible reports directly used for synthesis,36,35 anchors + Muñoz thesis
-Final,Identified linked ancillary reports/registrations,7,5 companion reports + 2 registry records; separate from direct report count
+Final,Identified linked ancillary reports/registrations,9,Updated study–report mapping; separate from 36 direct reports
 Final,Quantitative studies,33,Frozen analysis
 Final,Narrative-only studies,2,Frozen analysis
 Final,Effect estimates,62,Frozen analysis
+WHO ICTRP,Query-hit records,81,"Six queries, 5 December 2026"
+WHO ICTRP,Exported entries,79,Author-retained exports
+WHO ICTRP,Unique main registration IDs,68,Reconciled ledger
+WHO ICTRP,Exact matches to ClinicalTrials.gov,32,Exact main ID matches
+WHO ICTRP,Unmatched IDs,36,"34 not eligible, 1 linked, 1 potentially relevant"
+WHO ICTRP,Additional independent eligible studies,0,No additional confirmed eligible study
+Combined registries,Distinct main registration IDs,212,176 + 68 − 32
+Combined registries,Potentially relevant registrations,3,Eligibility or usable results unresolved
+RV006 reference list,References screened,76,Separate published reference-list check
+RV006 reference list,Initial exact matches,49,Reconciliation ledger
+RV006 reference list,Additional references screened,27,No additional confirmed eligible study

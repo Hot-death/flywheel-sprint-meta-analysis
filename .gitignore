@@ -2,3 +2,6 @@ reproduced/
 .Rhistory
 .RData
 .Rproj.user/
+
+__pycache__/
+Results_*/
